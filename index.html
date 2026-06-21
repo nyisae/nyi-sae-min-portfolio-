@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nyi Sae Min — Graphic Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-panel top"></div>
+  <div class="loader-panel bottom"></div>
+  <div class="loader-center">
+    <div class="loader-num" id="loaderNum">0</div>
+    <div class="loader-bar-track"><div class="loader-bar" id="loaderBar"></div></div>
+    <div class="loader-tag">Loading Portfolio</div>
+  </div>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#work" onclick="closeMobileMenu()">Work</a>
+  <a href="#services" onclick="closeMobileMenu()">Services</a>
+  <a href="#intro" onclick="closeMobileMenu()">About</a>
+  <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">NYI SAE MIN</a>
+  <ul class="nav-links">
+    <li><a href="#work">Work</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#intro">About</a></li>
+  </ul>
+  <a href="mailto:nyisaemin138@gmail.com" class="nav-cta">Get in Touch</a>
+  <button class="nav-burger" id="navBurger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-green" aria-hidden="true">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+    <div class="hero-grid"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow" id="heroEyebrow"><span class="hero-eyebrow-dot"></span>Portfolio &nbsp;·&nbsp; 2021 – 2026</p>
+    <h1 class="hero-display">
+      <span class="hero-line"><span class="hero-line-inner" id="hl1">NYI SAE</span></span>
+      <span class="hero-line accent-line"><span class="hero-line-inner" id="hl2">MIN</span></span>
+    </h1>
+    <div class="hero-search-wrap" id="heroSearchWrap">
+      <div class="hero-search-bar">
+        <svg class="hero-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0EDE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <span class="hero-search-text" id="heroSearchText"></span><span class="hero-search-cursor"></span>
+      </div>
+      <div class="hero-search-popup" id="heroSearchPopup">
+        <div class="hero-popup-icon">✦</div>
+        <div class="hero-popup-text">
+          <span class="hero-popup-title" id="heroPopupTitle">Graphic Designer</span>
+          <span class="hero-popup-sub" id="heroPopupSub">Visual Identity · Branding · Print</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-bottom" id="heroBottom">
+    <p class="hero-desc">Graphic design, motion graphics &amp; video editing.<br>Crafting bold visuals that connect audiences with brands.</p>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section" aria-hidden="true">
+  <div class="marquee-track">
+    <span class="marquee-item">Graphic Design <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Motion Graphics <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Video Editing <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Brand Identity <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Thumbnail Design <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Illustration <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Graphic Design <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Motion Graphics <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Video Editing <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Brand Identity <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Thumbnail Design <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Illustration <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Graphic Design <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Motion Graphics <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Video Editing <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Brand Identity <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Thumbnail Design <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Illustration <span class="marquee-dot">✦</span></span>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section id="intro">
+  <div class="section-label reveal">About</div>
+  <h2 class="intro-headline reveal">We use the power of <em>design &amp; motion</em> to fire the imagination, stir the soul, and move audiences to act.</h2>
+  <div class="intro-body">
+    <div class="about-photo reveal" id="aboutPhoto"><img src="assets/images/about-photo.jpg" alt="Nyi Sae Min portrait"></div>
+    <p class="intro-text reveal">
+      I'm a graphic designer with 5 years of professional experience, specializing in graphic design, motion graphics, and video editing. I've worked with brands such as Good Morning, TBH Lab, and Pu Sue, and created motion graphics and edits for Midnight Horror Story.<br><br>
+      I bring 2 years of agency experience, collaborating with creative teams to deliver strong visual identities, engaging motion content, and impactful storytelling. Passionate about clean design, smooth animation, and visuals that connect with audiences.
+    </p>
+    <div class="intro-skills reveal">
+      <div class="skill-row"><span>Graphic Design</span><span class="skill-num">01</span></div>
+      <div class="skill-row"><span>Motion Graphics</span><span class="skill-num">02</span></div>
+      <div class="skill-row"><span>Video Editing</span><span class="skill-num">03</span></div>
+      <div class="skill-row"><span>AI-Driven Tools</span><span class="skill-num">04</span></div>
+      <div class="skill-row"><span>Brand Identity</span><span class="skill-num">05</span></div>
+      <div class="skill-row"><span>Creative Storytelling</span><span class="skill-num">06</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- MIDNIGHT HORROR STORIES SHOWCASE -->
+<section id="midnightSection" class="mhs-section">
+  <div class="mhs-inner">
+    <!-- Header -->
+    <div class="mhs-header reveal">
+      <div class="mhs-header-left">
+        <div class="section-label" style="margin-bottom:16px">Motion Graphics · Video Editing</div>
+        <h2 class="mhs-title">Midnight<br><span>Horror Stories</span></h2>
+        <p class="mhs-subtitle">Dark, cinematic visuals crafted for Myanmar's horror storytelling channel.</p>
+      </div>
+      <div class="mhs-counter-wrap">
+        <div class="mhs-counter"><span id="mhsCur">01</span><span class="mhs-sep">/</span><span id="mhsTotal">06</span></div>
+      </div>
+    </div>
+
+    <!-- Main Slideshow -->
+    <div class="mhs-stage reveal">
+      <!-- Progress bar -->
+      <div class="mhs-progress"><div class="mhs-progress-bar" id="mhsBar"></div></div>
+
+      <!-- Slide track -->
+      <div class="mhs-track-wrap">
+        <div class="mhs-track" id="mhsTrack">
+          <div class="mhs-slide active" data-index="0">
+            <img src="assets/images/image-1.jpg" alt="Midnight Horror Stories — Photo 1">
+            <div class="mhs-slide-overlay"></div>
+            <div class="mhs-slide-caption">
+              <span class="mhs-slide-num">01</span>
+              <span class="mhs-slide-label">Motion Graphics</span>
+            </div>
+          </div>
+          <div class="mhs-slide" data-index="1">
+            <img src="assets/images/mhs-slide-1.jpg" alt="Midnight Horror Stories — Photo 2">
+            <div class="mhs-slide-overlay"></div>
+            <div class="mhs-slide-caption">
+              <span class="mhs-slide-num">02</span>
+              <span class="mhs-slide-label">Video Editing</span>
+            </div>
+          </div>
+          <div class="mhs-slide" data-index="2">
+            <img src="assets/images/mhs-slide-2.jpg" alt="Midnight Horror Stories — Photo 3">
+            <div class="mhs-slide-overlay"></div>
+            <div class="mhs-slide-caption">
+              <span class="mhs-slide-num">03</span>
+              <span class="mhs-slide-label">Dark Cinematic</span>
+            </div>
+          </div>
+          <div class="mhs-slide" data-index="3">
+            <img src="assets/images/mhs-slide-3.jpg" alt="Midnight Horror Stories — Photo 4">
+            <div class="mhs-slide-overlay"></div>
+            <div class="mhs-slide-caption">
+              <span class="mhs-slide-num">04</span>
+              <span class="mhs-slide-label">Horror Visuals</span>
+            </div>
+          </div>
+          <div class="mhs-slide" data-index="4">
+            <img src="assets/images/mhs-slide-4.jpg" alt="Midnight Horror Stories — Photo 5">
+            <div class="mhs-slide-overlay"></div>
+            <div class="mhs-slide-caption">
+              <span class="mhs-slide-num">05</span>
+              <span class="mhs-slide-label">Title Sequence</span>
+            </div>
+          </div>
+          <div class="mhs-slide" data-index="5">
+            <img src="assets/images/mhs-slide-5.jpg" alt="Midnight Horror Stories — Photo 6">
+            <div class="mhs-slide-overlay"></div>
+            <div class="mhs-slide-caption">
+              <span class="mhs-slide-num">06</span>
+              <span class="mhs-slide-label">Cinematic Edit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arrows -->
+      <button class="mhs-arr mhs-prev" id="mhsPrev" aria-label="Previous">←</button>
+      <button class="mhs-arr mhs-next" id="mhsNext" aria-label="Next">→</button>
+    </div>
+
+    <!-- Thumbnail strip -->
+    <div class="mhs-thumbs reveal" id="mhsThumbs">
+      <div class="mhs-thumb active" data-slide="0"><img src="assets/images/mhs-thumb-0.jpg" alt=""></div>
+      <div class="mhs-thumb" data-slide="1"><img src="assets/images/mhs-thumb-1.jpg" alt=""></div>
+      <div class="mhs-thumb" data-slide="2"><img src="assets/images/mhs-thumb-2.jpg" alt=""></div>
+      <div class="mhs-thumb" data-slide="3"><img src="assets/images/mhs-thumb-3.jpg" alt=""></div>
+      <div class="mhs-thumb" data-slide="4"><img src="assets/images/mhs-thumb-4.jpg" alt=""></div>
+      <div class="mhs-thumb" data-slide="5"><img src="assets/images/mhs-thumb-5.jpg" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<!-- DPMM CAROUSEL -->
+<div class="dpmm-section reveal" id="dpmmSection">
+  <div class="dpmm-header">
+    <div>
+      <div class="section-label" style="margin-bottom:12px">Thumbnail Design</div>
+      <h2 class="dpmm-title">DPMM <span>Yathar</span></h2>
+    </div>
+    <div class="dpmm-counter">
+      <span class="cur" id="dpmmCur">01</span> / <span id="dpmmTotal">06</span>
+    </div>
+  </div>
+
+  <div class="carousel-progress"><div class="carousel-progress-bar" id="cpbar"></div></div>
+
+  <div class="carousel-wrap">
+    <div class="carousel-track" id="ctrack">
+      <div class="carousel-slide active" data-index="0">
+        <img src="assets/images/carousel-0.jpg" alt="DPMM Yathar Thumbnail 1">
+        <div class="slide-overlay"></div>
+        <div class="slide-caption">
+          <div class="slide-num">01 / 06</div>
+          <div class="slide-title">Desert Warfare</div>
+        </div>
+      </div>      <div class="carousel-slide " data-index="1">
+        <img src="assets/images/carousel-1.jpg" alt="DPMM Yathar Thumbnail 2">
+        <div class="slide-overlay"></div>
+        <div class="slide-caption">
+          <div class="slide-num">02 / 06</div>
+          <div class="slide-title">Tropical Escape</div>
+        </div>
+      </div>      <div class="carousel-slide " data-index="2">
+        <img src="assets/images/carousel-2.jpg" alt="DPMM Yathar Thumbnail 3">
+        <div class="slide-overlay"></div>
+        <div class="slide-caption">
+          <div class="slide-num">03 / 06</div>
+          <div class="slide-title">Inferno City</div>
+        </div>
+      </div>      <div class="carousel-slide " data-index="3">
+        <img src="assets/images/carousel-3.jpg" alt="DPMM Yathar Thumbnail 4">
+        <div class="slide-overlay"></div>
+        <div class="slide-caption">
+          <div class="slide-num">04 / 06</div>
+          <div class="slide-title">Digital Matrix</div>
+        </div>
+      </div>      <div class="carousel-slide " data-index="4">
+        <img src="assets/images/carousel-4.jpg" alt="DPMM Yathar Thumbnail 5">
+        <div class="slide-overlay"></div>
+        <div class="slide-caption">
+          <div class="slide-num">05 / 06</div>
+          <div class="slide-title">Neon Corridor</div>
+        </div>
+      </div>      <div class="carousel-slide " data-index="5">
+        <img src="assets/images/carousel-5.jpg" alt="DPMM Yathar Thumbnail 6">
+        <div class="slide-overlay"></div>
+        <div class="slide-caption">
+          <div class="slide-num">06 / 06</div>
+          <div class="slide-title">Squid Game</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="carousel-nav">
+    <div class="carousel-dots" id="cdots">
+      <button class="cdot active" data-slide="0" aria-label="Slide 1"></button>
+      <button class="cdot " data-slide="1" aria-label="Slide 2"></button>
+      <button class="cdot " data-slide="2" aria-label="Slide 3"></button>
+      <button class="cdot " data-slide="3" aria-label="Slide 4"></button>
+      <button class="cdot " data-slide="4" aria-label="Slide 5"></button>
+      <button class="cdot " data-slide="5" aria-label="Slide 6"></button>
+    </div>
+    <div class="carousel-arrows">
+      <button class="carr" id="cprev" aria-label="Previous">&#8592;</button>
+      <button class="carr" id="cnext" aria-label="Next">&#8594;</button>
+    </div>
+  </div>
+</div>
+<!-- LION BRAND COVERFLOW -->
+<section id="lionSection">
+  <div class="lbc-header reveal">
+    <div>
+      <div class="section-label" style="margin-bottom:10px">Motion · Poster Design</div>
+      <h2 class="lbc-title">LION <span>Brand</span></h2>
+      <p class="lbc-subtitle">Earth Trading Co., Ltd.</p>
+    </div>
+    <div class="lbc-counter"><span class="lbc-cur" id="lbcCur">01</span> / 10</div>
+  </div>
+
+  <div class="lbc-progress">
+    <div class="lbc-progress-inner"><div class="lbc-pbar" id="lbcPbar"></div></div>
+  </div>
+
+  <div class="lbc-stage" id="lbcStage">
+    <div class="lbc-bg-glow" id="lbcGlow"></div>
+      <div class="lbc-item" data-index="0"><img src="assets/images/lbc-item-0.jpg" alt="PAO Win Wash"><div class="lbc-item-overlay"></div></div>
+      <div class="lbc-item" data-index="1"><img src="assets/images/lbc-item-1.jpg" alt="PAO Win Wash"><div class="lbc-item-overlay"></div></div>
+      <div class="lbc-item" data-index="2"><img src="assets/images/lbc-item-2.jpg" alt="Kodomo"><div class="lbc-item-overlay"></div></div>
+      <div class="lbc-item" data-index="3"><img src="assets/images/lbc-item-3.jpg" alt="PAO Super"><div class="lbc-item-overlay"></div></div>
+      <div class="lbc-item" data-index="4"><img src="assets/images/lbc-item-4.jpg" alt="PAO Win Wash"><div class="lbc-item-overlay"></div></div>
+      <div class="lbc-item" data-index="5"><img src="assets/images/lbc-item-5.jpg" alt="Shokubutsu"><div class="lbc-item-overlay"></div></div>
+      <div class="lbc-item" data-index="6"><img src="assets/images/lbc-item-6.jpg" alt="Shokubutsu"><div class="lbc-item-overlay"></div></div>
+      <div class="lbc-item" data-index="7"><img src="assets/images/lbc-item-7.jpg" alt="PAO Super"><div class="lbc-item-overlay"></div></div>
+      <div class="lbc-item" data-index="8"><img src="assets/images/lbc-item-8.jpg" alt="Shokubutsu"><div class="lbc-item-overlay"></div></div>
+      <div class="lbc-item" data-index="9"><img src="assets/images/lbc-item-9.jpg" alt="PAO Win Wash"><div class="lbc-item-overlay"></div></div>
+  </div>
+
+  <div class="lbc-caption" id="lbcCaption">
+    <div class="lbc-cap-title" id="lbcCapTitle"></div>
+    <div class="lbc-cap-sub" id="lbcCapSub"></div>
+  </div>
+
+  <div class="lbc-controls">
+    <button class="lbc-arrow" id="lbcPrev" aria-label="Previous">&#8592;</button>
+    <div class="lbc-dots" id="lbcDots"><button class="lbc-dot active" data-slide="0" aria-label="Slide 1"></button><button class="lbc-dot" data-slide="1" aria-label="Slide 2"></button><button class="lbc-dot" data-slide="2" aria-label="Slide 3"></button><button class="lbc-dot" data-slide="3" aria-label="Slide 4"></button><button class="lbc-dot" data-slide="4" aria-label="Slide 5"></button><button class="lbc-dot" data-slide="5" aria-label="Slide 6"></button><button class="lbc-dot" data-slide="6" aria-label="Slide 7"></button><button class="lbc-dot" data-slide="7" aria-label="Slide 8"></button><button class="lbc-dot" data-slide="8" aria-label="Slide 9"></button><button class="lbc-dot" data-slide="9" aria-label="Slide 10"></button></div>
+    <button class="lbc-arrow" id="lbcNext" aria-label="Next">&#8594;</button>
+  </div>
+</section>
+
+<!-- GOOD MORNING BRAND IDENTITY -->
+<section id="gmSection">
+  <div class="gmc-header reveal">
+    <div>
+      <div class="section-label" style="margin-bottom:10px">Brand Identity</div>
+      <h2 class="gmc-title">Good <span>Morning</span></h2>
+      <p class="gmc-subtitle">The Real Taste of Freshness</p>
+    </div>
+    <div class="gmc-counter"><span class="gmc-cur" id="gmcCur">01</span> / 05</div>
+  </div>
+
+  <div class="gmc-progress">
+    <div class="gmc-progress-inner"><div class="gmc-pbar" id="gmcPbar"></div></div>
+  </div>
+
+  <div class="gmc-stage" id="gmcStage">
+    <div class="gmc-bg-glow" id="gmcGlow"></div>
+      <div class="gmc-item" data-index="0"><img src="assets/images/gmc-item-0.jpg" alt="Good Morning"><div class="gmc-item-overlay"></div></div>
+      <div class="gmc-item" data-index="1"><img src="assets/images/gmc-item-1.jpg" alt="Good Morning"><div class="gmc-item-overlay"></div></div>
+      <div class="gmc-item" data-index="2"><img src="assets/images/gmc-item-2.jpg" alt="Good Morning"><div class="gmc-item-overlay"></div></div>
+      <div class="gmc-item" data-index="3"><img src="assets/images/gmc-item-3.jpg" alt="Good Morning"><div class="gmc-item-overlay"></div></div>
+      <div class="gmc-item" data-index="4"><img src="assets/images/gmc-item-4.jpg" alt="Good Morning"><div class="gmc-item-overlay"></div></div>
+  </div>
+
+  <div class="gmc-caption" id="gmcCaption">
+    <div class="gmc-cap-title" id="gmcCapTitle"></div>
+    <div class="gmc-cap-sub"   id="gmcCapSub"></div>
+  </div>
+
+  <div class="gmc-controls">
+    <button class="gmc-arrow" id="gmcPrev" aria-label="Previous">&#8592;</button>
+    <div class="gmc-dots" id="gmcDots"><button class="gmc-dot active" data-slide="0" aria-label="Slide 1"></button><button class="gmc-dot" data-slide="1" aria-label="Slide 2"></button><button class="gmc-dot" data-slide="2" aria-label="Slide 3"></button><button class="gmc-dot" data-slide="3" aria-label="Slide 4"></button><button class="gmc-dot" data-slide="4" aria-label="Slide 5"></button></div>
+    <button class="gmc-arrow" id="gmcNext" aria-label="Next">&#8594;</button>
+  </div>
+</section>
+
+<!-- ILLUSTRATION SECTION -->
+<section id="illuSection">
+  <div class="illu-header reveal">
+    <div>
+      <div class="section-label" style="margin-bottom:10px">Illustration &amp; Packaging</div>
+      <h2 class="illu-title">Top <span>3</span> Illustrations</h2>
+      <p class="illu-subtitle">Concept · Mockup · Design</p>
+    </div>
+    <div class="illu-count-badge">05</div>
+  </div>
+
+  <div class="illu-marquee-wrap" id="illuWrap">
+    <div class="illu-track" id="illuTrack">
+        <div class="illu-card" data-index="0">
+          <div class="illu-card-img" style="aspect-ratio:1/1">
+            <img src="assets/images/illustration-1.jpg" alt="Ben-10 RV" loading="lazy">
+          </div>
+          <div class="illu-card-info">
+            <span class="illu-card-cat">Illustration</span>
+            <span class="illu-card-title">Ben-10 RV</span>
+          </div>
+        </div>
+        <div class="illu-card" data-index="1">
+          <div class="illu-card-img" style="aspect-ratio:2480/3508">
+            <img src="assets/images/illustration-2.jpg" alt="Stand By Me" loading="lazy">
+          </div>
+          <div class="illu-card-info">
+            <span class="illu-card-cat">Poster Design</span>
+            <span class="illu-card-title">Stand By Me</span>
+          </div>
+        </div>
+        <div class="illu-card" data-index="2">
+          <div class="illu-card-img" style="aspect-ratio:6500/5100">
+            <img src="assets/images/illustration-3.jpg" alt="CeraVe Baby" loading="lazy">
+          </div>
+          <div class="illu-card-info">
+            <span class="illu-card-cat">Packaging Mockup</span>
+            <span class="illu-card-title">CeraVe Baby</span>
+          </div>
+        </div>
+        <div class="illu-card" data-index="3">
+          <div class="illu-card-img" style="aspect-ratio:3508/2480">
+            <img src="assets/images/illustration-4.jpg" alt="Myanmar Bus" loading="lazy">
+          </div>
+          <div class="illu-card-info">
+            <span class="illu-card-cat">Illustration</span>
+            <span class="illu-card-title">Myanmar Bus</span>
+          </div>
+        </div>
+        <div class="illu-card" data-index="4">
+          <div class="illu-card-img" style="aspect-ratio:1/1">
+            <img src="assets/images/illustration-5.jpg" alt="Baby Sunscreen" loading="lazy">
+          </div>
+          <div class="illu-card-info">
+            <span class="illu-card-cat">Packaging Design</span>
+            <span class="illu-card-title">Baby Sunscreen</span>
+          </div>
+        </div>
+
+        <div class="illu-card" data-index="0">
+          <div class="illu-card-img" style="aspect-ratio:1/1">
+            <img src="assets/images/illustration-6.jpg" alt="Ben-10 RV" loading="lazy">
+          </div>
+          <div class="illu-card-info">
+            <span class="illu-card-cat">Illustration</span>
+            <span class="illu-card-title">Ben-10 RV</span>
+          </div>
+        </div>
+        <div class="illu-card" data-index="1">
+          <div class="illu-card-img" style="aspect-ratio:2480/3508">
+            <img src="assets/images/illustration-7.jpg" alt="Stand By Me" loading="lazy">
+          </div>
+          <div class="illu-card-info">
+            <span class="illu-card-cat">Poster Design</span>
+            <span class="illu-card-title">Stand By Me</span>
+          </div>
+        </div>
+        <div class="illu-card" data-index="2">
+          <div class="illu-card-img" style="aspect-ratio:6500/5100">
+            <img src="assets/images/illustration-8.jpg" alt="CeraVe Baby" loading="lazy">
+          </div>
+          <div class="illu-card-info">
+            <span class="illu-card-cat">Packaging Mockup</span>
+            <span class="illu-card-title">CeraVe Baby</span>
+          </div>
+        </div>
+        <div class="illu-card" data-index="3">
+          <div class="illu-card-img" style="aspect-ratio:3508/2480">
+            <img src="assets/images/illustration-9.jpg" alt="Myanmar Bus" loading="lazy">
+          </div>
+          <div class="illu-card-info">
+            <span class="illu-card-cat">Illustration</span>
+            <span class="illu-card-title">Myanmar Bus</span>
+          </div>
+        </div>
+        <div class="illu-card" data-index="4">
+          <div class="illu-card-img" style="aspect-ratio:1/1">
+            <img src="assets/images/illustration-10.jpg" alt="Baby Sunscreen" loading="lazy">
+          </div>
+          <div class="illu-card-info">
+            <span class="illu-card-cat">Packaging Design</span>
+            <span class="illu-card-title">Baby Sunscreen</span>
+          </div>
+        </div>
+
+    </div>
+  </div>
+
+  <div class="illu-controls reveal">
+    <div class="illu-speed-hint">
+      <div class="illu-speed-line"></div>
+      Drag to explore
+    </div>
+    <div class="illu-arrows">
+      <button class="illu-arr" id="illuPrev" aria-label="Scroll left">&#8592;</button>
+      <button class="illu-arr" id="illuNext" aria-label="Scroll right">&#8594;</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- MOTION GRAPHICS VIDEO COVERFLOW -->
+<section id="motionVideoSection">
+  <div class="mvc-header reveal">
+    <div>
+      <div class="section-label" style="margin-bottom:10px">Motion Graphics · Video Editing</div>
+      <h2 class="mvc-title">Motion <span>Graphics</span></h2>
+      <p class="mvc-subtitle">Animation · Brand Films · Reels</p>
+    </div>
+    <div class="mvc-counter"><span class="mvc-cur" id="mvcCur">01</span> / 05</div>
+  </div>
+
+  <div class="mvc-progress">
+    <div class="mvc-progress-inner"><div class="mvc-pbar" id="mvcPbar"></div></div>
+  </div>
+
+  <div class="mvc-stage" id="mvcStage">
+      <div class="mvc-item" data-index="0" id="mvcItem0">
+        <video src="assets/videos/mvc-video-0.mp4" muted playsinline loop preload="metadata" id="mvcVid0"></video>
+        <div class="mvc-item-overlay"></div>
+        <div class="mvc-play-hint"><div class="mvc-play-dot"></div>Playing</div>
+      </div>
+      <div class="mvc-item" data-index="1" id="mvcItem1">
+        <video src="assets/videos/mvc-video-1.mp4" muted playsinline loop preload="metadata" id="mvcVid1"></video>
+        <div class="mvc-item-overlay"></div>
+        <div class="mvc-play-hint"><div class="mvc-play-dot"></div>Playing</div>
+      </div>
+      <div class="mvc-item" data-index="2" id="mvcItem2">
+        <video src="assets/videos/mvc-video-2.mp4" muted playsinline loop preload="metadata" id="mvcVid2"></video>
+        <div class="mvc-item-overlay"></div>
+        <div class="mvc-play-hint"><div class="mvc-play-dot"></div>Playing</div>
+      </div>
+      <div class="mvc-item" data-index="3" id="mvcItem3">
+        <video src="assets/videos/mvc-video-3.mp4" muted playsinline loop preload="metadata" id="mvcVid3"></video>
+        <div class="mvc-item-overlay"></div>
+        <div class="mvc-play-hint"><div class="mvc-play-dot"></div>Playing</div>
+      </div>
+      <div class="mvc-item" data-index="4" id="mvcItem4">
+        <video src="assets/videos/mvc-video-4.mp4" muted playsinline loop preload="metadata" id="mvcVid4"></video>
+        <div class="mvc-item-overlay"></div>
+        <div class="mvc-play-hint"><div class="mvc-play-dot"></div>Playing</div>
+      </div>
+  </div>
+
+  <div class="mvc-caption" id="mvcCaption">
+    <div class="mvc-cap-title" id="mvcCapTitle"></div>
+    <div class="mvc-cap-sub" id="mvcCapSub"></div>
+  </div>
+
+  <div class="mvc-controls">
+    <button class="mvc-arrow" id="mvcPrev" aria-label="Previous">&#8592;</button>
+    <div class="mvc-dots" id="mvcDots">
+      <button class="mvc-dot active" data-slide="0" aria-label="Slide 1"></button>
+      <button class="mvc-dot" data-slide="1" aria-label="Slide 2"></button>
+      <button class="mvc-dot" data-slide="2" aria-label="Slide 3"></button>
+      <button class="mvc-dot" data-slide="3" aria-label="Slide 4"></button>
+      <button class="mvc-dot" data-slide="4" aria-label="Slide 5"></button>
+    </div>
+    <button class="mvc-arrow" id="mvcNext" aria-label="Next">&#8594;</button>
+  </div>
+</section>
+
+<!-- SERVICES (MY SERVICES) -->
+<section id="services">
+  <div class="services-top reveal">
+    <h2 class="services-headline">My<br>Services</h2>
+    <p class="services-intro">
+      From initial concept through final delivery — I handle the full creative stack. Whether it's a brand campaign, a motion piece, or a thumbnail that stops the scroll, every output is built to be memorable and on-brand.
+    </p>
+  </div>
+  <div class="services-cols reveal">
+    <div class="service-col">
+      <p class="service-col-title">Graphic Design</p>
+      <ul class="service-list">
+        <li>Brand Identity Design</li>
+        <li>Poster &amp; Print Design</li>
+        <li>Social Media Graphics</li>
+        <li>Thumbnail Design</li>
+        <li>Photo Manipulation</li>
+        <li>Illustration</li>
+        <li>Creative Advertising</li>
+      </ul>
+    </div>
+    <div class="service-col" style="padding-left:32px">
+      <p class="service-col-title">Motion Graphics</p>
+      <ul class="service-list">
+        <li>Motion Graphics</li>
+        <li>Animated Ads</li>
+        <li>Kinetic Typography</li>
+        <li>Logo Animation</li>
+        <li>Title Sequences</li>
+        <li>Promo &amp; Teaser Videos</li>
+        <li>AI-Driven Animation</li>
+      </ul>
+    </div>
+    <div class="service-col" style="padding-left:32px">
+      <p class="service-col-title">Video Editing</p>
+      <ul class="service-list">
+        <li>Video Editing &amp; Post</li>
+        <li>Color Grading</li>
+        <li>Sound Design</li>
+        <li>Stream Layouts</li>
+        <li>YouTube Content</li>
+        <li>Horror &amp; Cinematic Edits</li>
+        <li>Content Strategy</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="testimonials-inner">
+    <div class="section-label reveal">What Clients Say</div>
+    <div class="testimonials-grid">
+      <div class="testimonial reveal">
+        <p class="testimonial-quote">"The <em>consistency and craft never waver</em>. From the creative, the prep, and the overall production experience — the process and the end result were nothing short of high quality."</p>
+        <p class="testimonial-from">Brand Partner · Good Morning</p>
+      </div>
+      <div class="testimonial reveal">
+        <p class="testimonial-quote">"Nyi Sae Min understood our brand identity from day one. The <em>thumbnails drove real growth</em> — exactly the visual punch we needed to stand out in Myanmar's streaming scene."</p>
+        <p class="testimonial-from">DPMM Yathar · PUBG Streamer</p>
+      </div>
+      <div class="testimonial reveal">
+        <p class="testimonial-quote">"Working with this level of creative problem-solving is rare. <em>Every asset delivered exceeded expectations</em> — on time, on brief, and always on brand."</p>
+        <p class="testimonial-from">Creative Director · Agency Partner</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENT LOGOS -->
+<section id="clients">
+  <div class="clients-inner">
+    <div class="section-label reveal">Brands I've Worked With</div>
+    <div class="clients-logos reveal">
+      <span class="client-logo">GOOD MORNING</span>
+      <span class="client-logo">TBH LAB</span>
+      <span class="client-logo">PU SUE</span>
+      <span class="client-logo">MIDNIGHT HORROR STORY</span>
+      <span class="client-logo">DPMM YATHAR</span>
+      <span class="client-logo">LION BRAND</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner">
+
+    <!-- Eyebrow label -->
+    <div class="section-label reveal">Let's Work Together</div>
+
+    <!-- Main CTA block -->
+    <div class="cta-block reveal">
+      <div class="cta-left">
+        <p class="cta-availability"><span class="cta-dot"></span>Available for new projects</p>
+        <h2 class="cta-headline">Have an idea?<br>Let's make it <em>real.</em></h2>
+        <p class="cta-subtext">From motion graphics to brand campaigns — I bring bold visuals to life. Based in Myanmar, open to remote worldwide.</p>
+        <a href="mailto:nyisaemin138@gmail.com" class="cta-btn">
+          <span>Start a Project</span>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="cta-or">
+          <span>or just say hello</span>
+          <a href="mailto:nyisaemin138@gmail.com" class="cta-email-link">nyisaemin138@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="cta-right">
+        <!-- Services quick list -->
+        <div class="cta-services">
+          <p class="cta-services-label">What I do</p>
+          <ul class="cta-services-list">
+            <li><span class="cta-snum">01</span>Motion Graphics</li>
+            <li><span class="cta-snum">02</span>Video Editing</li>
+            <li><span class="cta-snum">03</span>Brand Identity</li>
+            <li><span class="cta-snum">04</span>Thumbnail Design</li>
+            <li><span class="cta-snum">05</span>Illustration</li>
+          </ul>
+        </div>
+
+        <!-- Contact details -->
+        <div class="cta-details">
+          <a href="tel:+09961411118" class="cta-detail-item">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M12.5 9.8l-2.3-.27a1 1 0 00-.85.28L7.8 11.4A10.5 10.5 0 012.6 6.2l1.6-1.56a1 1 0 00.27-.86L4.2 1.5A1 1 0 003.2.5H1.52A1 1 0 00.5 1.6C.5 8.16 5.84 13.5 12.4 13.5a1 1 0 001.1-1V9.8a1 1 0 00-1-1z" fill="currentColor"/></svg>
+            +09 961 411 118
+          </a>
+          <span class="cta-detail-item">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 3.5h12v8H1v-8zm0 0l6 4.5 6-4.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+            Myanmar · Remote Available
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer bar -->
+    <div class="contact-bottom reveal">
+      <div class="contact-social">
+        <a href="#" class="social-link">Behance</a>
+        <a href="#" class="social-link">Instagram</a>
+        <a href="#" class="social-link">LinkedIn</a>
+        <a href="#" class="social-link">Facebook</a>
+      </div>
+      <p class="footer-copy">© 2026 Nyi Sae Min — Graphic Designer</p>
+    </div>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
